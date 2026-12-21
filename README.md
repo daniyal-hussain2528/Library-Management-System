@@ -1,5 +1,5 @@
 ## 📚 LIBRARY MANAGEMENT SYSTEM
-https://psqkypcrg84rtahjcizfsh.streamlit.app/
+https://library-management-system-6rtzdhnkhcoxmyqcq4zwr3.streamlit.app/
 ## Complete Step-by-Step Implementation Guide
 
 ---
